@@ -1,5 +1,5 @@
-- Fix the typos on the README and front page of the docs "Auotomatically", Nice spelling
-- Write API Documentation for current features
-- Unit tests / code refactor until coverage is at 100%
-- Any other design changes to the API
-- Release v0.1 pypi package
+- [ ] Fix the typos on the README and front page of the docs "Auotomatically", Nice spelling
+- [ ] Write API Documentation for current features
+- [ ] Unit tests / code refactor until coverage is at 100%
+- [ ] Any other design changes to the API
+- [ ] Release v0.1 pypi package
