@@ -1,4 +1,6 @@
 - [x] Fix the typos on the README and front page of the docs "Auotomatically", Nice spelling
+- [ ] Update readme with new pip install link
+- [ ] Docs move score + util into same page but different top level links?
 - [ ] Write API Documentation for current features
 - [ ] Unit tests / code refactor until coverage is at 100%
 - [ ] Any other design changes to the API
